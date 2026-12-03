@@ -326,9 +326,9 @@ body{
 
 .favorite{
 
-    background:#E8D5FF;
+    background:#64eb5da8;
 
-    color:#7A3DB8;
+    color:#0c7f27;
 
 }
 
@@ -1023,4 +1023,460 @@ textarea.form-control{
 
     border-top:none;
 
+}
+/* CART ITEM */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cart-item-info h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #3b3028;
+}
+
+.cart-item-info small {
+  color: #888;
+  font-size: 12px;
+}
+
+/* KONTROL JUMLAH */
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-qty-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e5d8ca;
+  border-radius: 50%;
+  background: #fff8f0;
+  color: #6F4E37;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cart-qty-btn:hover {
+  background: #6F4E37;
+  color: white;
+}
+
+.cart-qty {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+}
+
+/* TOMBOL HAPUS */
+.cart-remove {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #fff0f0;
+  color: #dc3545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cart-remove:hover {
+  background: #dc3545;
+  color: white;
+}
+/* FIX WARNA SECTION MENU FAVORIT */
+.favorite-menu {
+    background: #F3E5D8 !important;
+}
+
+/* JUDUL MENU FAVORIT */
+.favorite-menu .section-title {
+    color: #6F4E37 !important;
+}
+
+.favorite-menu .section-subtitle {
+    color: #6F4E37 !important;
+}
+
+/* BADGE FAVORITE */
+.menu-badge.favorite {
+    background: #f19451 !important;
+    color: #8a3e0c !important;
+}
+/* =====================================
+   MOBILE RESPONSIVE - VOLT3RA COFFEE
+===================================== */
+
+@media (max-width: 576px) {
+
+    /* HERO SECTION */
+    .hero {
+        padding: 90px 0 50px;
+        text-align: left;
+    }
+
+    .hero-title {
+        font-size: 32px;
+        line-height: 1.25;
+        text-align: left;
+    }
+
+    .hero-brand {
+        font-size: 23px;
+        text-align: left;
+    }
+
+    .hero-tagline {
+        font-size: 11px;
+        letter-spacing: 2px;
+        text-align: left;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+    .hero-button {
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .hero-button .btn {
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        margin-top: 15px;
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+        font-size: 27px;
+        text-align: left;
+    }
+
+    .section-subtitle {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    /* FEATURES */
+    .features h2 {
+        font-size: 25px;
+        text-align: left;
+    }
+
+    .features p {
+        font-size: 13px;
+        line-height: 1.6;
+        text-align: left;
+    }
+
+    .feature-card {
+        padding: 20px;
+    }
+
+    .feature-card h4 {
+        font-size: 17px;
+    }
+
+    /* MENU */
+    .favorite-menu {
+        padding: 55px 0;
+    }
+
+    .menu-item {
+        padding: 12px;
+        gap: 10px;
+        border-radius: 15px;
+    }
+
+    .menu-img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .menu-item h5 {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .menu-item span {
+        font-size: 12px;
+    }
+
+    .menu-badge {
+        font-size: 10px;
+        padding: 5px 10px;
+        margin-bottom: 6px;
+    }
+
+    .cart-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+        flex-shrink: 0;
+    }
+
+    #toggleMenu {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    /* ORDER SECTION */
+    .order-section {
+        padding: 55px 0;
+    }
+
+    .order-card {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .order-card .form-label {
+        font-size: 13px;
+    }
+
+    .form-control {
+        font-size: 13px;
+        height: 48px;
+    }
+
+    .payment-card h6 {
+        font-size: 14px;
+    }
+
+    .payment-card small {
+        font-size: 11px;
+    }
+
+    .total-box h3 {
+        font-size: 26px;
+    }
+
+    /* ABOUT */
+    .about {
+        text-align: left;
+    }
+
+    .about h2 {
+        font-size: 25px;
+    }
+
+    .about p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .about-box h3 {
+        font-size: 25px;
+    }
+
+    .about-box span {
+        font-size: 12px;
+    }
+
+    /* FOOTER */
+    .footer {
+        text-align: left;
+    }
+
+    .footer p,
+    .footer li {
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   VOLT3RA HERO CAROUSEL
+================================= */
+
+.hero-carousel {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    border-radius: 32px;
+    overflow: hidden;
+    background: transparent;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.hero-carousel .carousel-inner {
+    width: 100%;
+    height: 400px;
+    border-radius: 32px;
+    overflow: hidden;
+    background: transparent;
+}
+
+/* Slide */
+.hero-carousel .carousel-item {
+    height: 400px;
+    background: transparent;
+}
+
+/* Gambar */
+.hero-carousel .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Indikator */
+.hero-carousel .carousel-indicators {
+    margin-bottom: 12px;
+    z-index: 5;
+}
+
+.hero-carousel .carousel-indicators button {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: none;
+}
+
+/* Tombol navigasi */
+.hero-carousel .carousel-control-prev,
+.hero-carousel .carousel-control-next {
+    width: 12%;
+    z-index: 5;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .hero-carousel {
+        max-width: 100%;
+        border-radius: 24px;
+    }
+
+    .hero-carousel .carousel-inner {
+        height: 260px;
+        border-radius: 24px;
+    }
+
+    .hero-carousel .carousel-item {
+        height: 260px;
+    }
+}
+.btn-order {
+    background-color: #6F4E37;
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 30px;
+}
+
+.btn-order i {
+    color: #FFFFFF !important;
+    margin-right: 8px;
+}
+
+.btn-order:hover {
+    background-color: #5A3E2B;
+    color: #FFFFFF !important;
+}
+
+.btn-order:hover i {
+    color: #FFFFFF !important;
+}
+
+/* FIX UKURAN HERO CAROUSEL DI HP */
+@media (max-width: 576px) {
+
+    .hero-carousel {
+        max-width: 100% !important;
+        margin: 10px auto 0 !important;
+        border-radius: 20px !important;
+    }
+
+    .hero-carousel .carousel-inner {
+        height: 210px !important;
+        border-radius: 20px !important;
+    }
+
+    .hero-carousel .carousel-item {
+        height: 210px !important;
+    }
+
+    .hero-carousel .carousel-item img {
+        height: 210px !important;
+        width: 100% !important;
+        object-fit: cover !important;
+    }
+
+}
+
+/* HERO CAROUSEL MOBILE - SIDE SPACING */
+@media (max-width: 576px) {
+
+    .hero-carousel {
+        width: calc(100% - 36px) !important;
+        max-width: 100% !important;
+        margin: 10px auto 0 !important;
+        border-radius: 20px !important;
+    }
+
+    .hero-carousel .carousel-inner {
+        height: 210px !important;
+        border-radius: 20px !important;
+    }
+
+    .hero-carousel .carousel-item {
+        height: 210px !important;
+    }
+
+    .hero-carousel .carousel-item img {
+        width: 100% !important;
+        height: 210px !important;
+        object-fit: cover !important;
+    }
+
+}
+.social-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    color: #6F4E37;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #C89B3C;
+}
+
+.social-links i {
+    margin-right: 5px;
 }

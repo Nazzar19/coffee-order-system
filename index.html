@@ -59,24 +59,25 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
 
-                <ul class="navbar-nav ms-auto">
-
+                <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item">
-                        <a class="nav-link active" href="#">Home</a>
+                        <a class="nav-link" href="#hero">Home</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Menu</a>
+                        <a class="nav-link" href="#menu">Menu</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Tentang</a>
+                        <a class="nav-link" href="#about">Tentang</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Kontak</a>
+                        <a class="nav-link" href="#order">
+                            <i class="bi bi-cart3"></i> Keranjang
+                            <span id="cartCount">0</span>
+                        </a>
                     </li>
-
                 </ul>
 
             </div>
@@ -89,7 +90,7 @@
     <!-- Hero -->
     <!-- ========================= -->
 
-    <section class="hero">
+    <section id="hero" class="hero">
 
         <div class="container">
 
@@ -103,12 +104,6 @@
                         Fresh Ground Coffee
 
                     </p>
-
-                    <h2 class="hero-brand">
-
-                        VOLT3RA COFFEE
-
-                    </h2>
 
                     <h1 class="hero-title">
 
@@ -129,39 +124,88 @@
 
                     <div class="hero-button">
 
-                        <a href="#menu-order"
-                            class="btn btn-coffee btn-lg">
-
-                            Pesan Sekarang
-
-                        </a>
-
                         <a href="#menu"
-                            class="btn btn-outline-dark btn-lg">
-
-                            <i class="bi bi-cup-hot-fill"></i>
-
-                            Lihat Menu
-
+                            class="btn btn-coffee btn-lg">
+                            <i class="bi bi-cart-check"></i>
+                            Pesan Sekarang
                         </a>
 
                     </div>
 
                 </div>
 
-                <div class="col-lg-6 text-center"
-                    data-aos="fade-left">
+                
+                <div id="heroCarousel" class="carousel slide hero-carousel"
+                    data-bs-ride="carousel"
+                    data-bs-interval="3500">
 
-                    <div class="hero-image-box">
+                    <!-- Indikator -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide-to="0" class="active"
+                            aria-current="true"></button>
 
-                        <img
-                            src="/src/assets/images/hero-coffee.jpg"
-                            class="hero-image"
-                            alt="Coffee">
+                        <button type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide-to="1"></button>
+
+                        <button type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide-to="2"></button>
+
+                        <button type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide-to="3"></button>
+
+                        <button type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide-to="4"></button>
+                    </div>
+
+                    <!-- Foto -->
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <img src="/src/assets/images/hero-coffee.jpg"
+                                class="d-block w-100" alt="VOLT3RA Coffee 1">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="/src/assets/images/cokelat-original.jpeg"
+                                class="d-block w-100" alt="VOLT3RA Coffee 2">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="/src/assets/images/Veloura-roast.jpg"
+                                class="d-block w-100" alt="VOLT3RA Coffee 3">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="/src/assets/images/premium-matcha.jpg"
+                                class="d-block w-100" alt="VOLT3RA Coffee 4">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="/src/assets/images/hero-coffee5.jpg"
+                                class="d-block w-100" alt="VOLT3RA Coffee 5">
+                        </div>
 
                     </div>
 
+                    <!-- Tombol kiri -->
+                    <button class="carousel-control-prev"
+                            type="button"
+                            data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <!-- Tombol kanan -->
+                    <button class="carousel-control-next"
+                            type="button"
+                            data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
                 </div>
+
 
             </div>
 
@@ -283,11 +327,11 @@
         <div class="text-center mb-5" data-aos="fade-up">
 
             <h2 class="section-title">
-                Menu Favorit
+                Menu VOLT3RA COFFEE
             </h2>
 
             <p class="section-subtitle">
-                Pilihan menu favorit VOLT3RA COFFEE
+                Tersedia Coffee dan Non-Coffee
             </p>
 
         </div>
@@ -295,6 +339,14 @@
         <!-- ================= MENU UTAMA ================= -->
 
         <div class="row gy-4">
+
+            <!-- KATEGORI COFFEE -->
+            <div class="col-12">
+                <div class="menu-category">
+                    <h3>☕ COFFEE</h3>
+                    <span></span>
+                </div>
+            </div>
 
             <!-- Kopi Jahe -->
             <div class="col-lg-6">
@@ -307,11 +359,38 @@
 
                     <div class="flex-grow-1">
 
+                        <h5>Kopi Jahe</h5>
+
+                        <span>Rp7.000</span>
+
+                    </div>
+
+                    <button class="cart-btn">
+                        <i class="bi bi-cart3"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- americano -->
+            <div class="col-lg-6">
+
+                <div class="menu-item"
+                    data-aos="fade-up"
+                    data-aos-delay="100">
+
+                    <img src="/src/assets/images/americano.jpg"
+                        class="menu-img"
+                        alt="americano">
+
+                    <div class="flex-grow-1">
+
                         <small class="menu-badge signature">
                             ⚡ Signature
                         </small>
 
-                        <h5>Kopi Jahe</h5>
+                        <h5>americano</h5>
 
                         <span>Rp8.000</span>
 
@@ -325,26 +404,23 @@
 
             </div>
 
-            <!-- Taro Latte -->
+            <!-- Deadline Drip -->
             <div class="col-lg-6">
 
                 <div class="menu-item"
                     data-aos="fade-up"
-                    data-aos-delay="100">
+                    data-aos-delay="200">
 
-                    <img src="/src/assets/images/taro-latte.png"
+                    <img src="/src/assets/images/deadline-drip.jpg"
                         class="menu-img"
-                        alt="Taro Latte">
+                        alt="Deadline Drip">
 
                     <div class="flex-grow-1">
 
-                        <small class="menu-badge favorite">
-                            💜 Favorite
-                        </small>
 
-                        <h5>Taro Latte</h5>
+                        <h5>Deadline Drip</h5>
 
-                        <span>Rp10.000</span>
+                        <span>Rp11.000</span>
 
                     </div>
 
@@ -356,16 +432,16 @@
 
             </div>
 
-            <!-- Kopi Susu Gula Aren -->
+            <!-- Veloura Roast -->
             <div class="col-lg-6">
 
                 <div class="menu-item"
                     data-aos="fade-up"
-                    data-aos-delay="200">
+                    data-aos-delay="300">
 
-                    <img src="/src/assets/images/kopi-susu-gula-aren.png"
+                    <img src="/src/assets/images/veloura-roast.jpg"
                         class="menu-img"
-                        alt="Kopi Susu Gula Aren">
+                        alt="Veloura Roast">
 
                     <div class="flex-grow-1">
 
@@ -373,36 +449,9 @@
                             ⭐ Best Seller
                         </small>
 
-                        <h5>Kopi Susu Gula Aren</h5>
+                        <h5>Veloura Roast</h5>
 
-                        <span>Rp10.000</span>
-
-                    </div>
-
-                    <button class="cart-btn">
-                        <i class="bi bi-cart3"></i>
-                    </button>
-
-                </div>
-
-            </div>
-
-            <!-- Es Cokelat -->
-            <div class="col-lg-6">
-
-                <div class="menu-item"
-                    data-aos="fade-up"
-                    data-aos-delay="300">
-
-                    <img src="/src/assets/images/es-coklat.png"
-                        class="menu-img"
-                        alt="Es Cokelat">
-
-                    <div class="flex-grow-1">
-
-                        <h5>Es Cokelat</h5>
-
-                        <span>Rp10.000</span>
+                        <span>Rp12.000</span>
 
                     </div>
 
@@ -414,22 +463,22 @@
 
             </div>
 
-            <!-- Kopi Susu Vanilla -->
+            <!-- Just Friend -->
             <div class="col-lg-6">
 
                 <div class="menu-item"
                     data-aos="fade-up"
                     data-aos-delay="400">
 
-                    <img src="/src/assets/images/kopi-susu-vanila.png"
+                    <img src="/src/assets/images/just-friend.jpg"
                         class="menu-img"
-                        alt="Kopi Susu Vanilla">
+                        alt="Just Friend">
 
                     <div class="flex-grow-1">
 
-                        <h5>Kopi Susu Vanilla</h5>
+                        <h5>Just Friend</h5>
 
-                        <span>Rp10.000</span>
+                        <span>Rp12.000</span>
 
                     </div>
 
@@ -441,22 +490,22 @@
 
             </div>
 
-            <!-- Caramel Latte -->
+            <!-- Better Hug -->
             <div class="col-lg-6">
 
                 <div class="menu-item"
                     data-aos="fade-up"
                     data-aos-delay="500">
 
-                    <img src="/src/assets/images/caramel-latte.png"
+                    <img src="/src/assets/images/better-hug.jpg"
                         class="menu-img"
-                        alt="Caramel Latte">
+                        alt="Better Hug">
 
                     <div class="flex-grow-1">
 
-                        <h5>Caramel Latte</h5>
+                        <h5>Better Hug</h5>
 
-                        <span>Rp10.000</span>
+                        <span>Rp12.000</span>
 
                     </div>
 
@@ -478,20 +527,28 @@
 
             <div class="row gy-4 mt-2">
 
-                <!-- Kopi Hitam -->
+                <!-- KATEGORI NON-COFFEE -->
+                <div class="col-12">
+                    <div class="menu-category">
+                        <h3>🥤 NON-COFFEE</h3>
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- Joshua -->
 
                 <div class="col-lg-6">
 
                     <div class="menu-item">
 
-                        <img src="/src/assets/images/kopi-hitam.png"
+                        <img src="/src/assets/images/joshua.jpg"
                             class="menu-img">
 
                         <div class="flex-grow-1">
 
-                            <h5>Kopi Hitam</h5>
+                            <h5>Joshua</h5>
 
-                            <span>Rp8.000</span>
+                            <span>Rp5.000</span>
 
                         </div>
 
@@ -505,20 +562,20 @@
 
                 </div>
 
-                <!-- Kopi Susu -->
+                <!-- Pure Matcha -->
 
                 <div class="col-lg-6">
 
                     <div class="menu-item">
 
-                        <img src="/src/assets/images/kopi-susu.png"
+                        <img src="/src/assets/images/pure-matcha.jpg"
                             class="menu-img">
 
                         <div class="flex-grow-1">
 
-                            <h5>Kopi Susu</h5>
+                            <h5>Pure Matcha</h5>
 
-                            <span>Rp8.000</span>
+                            <span>Rp13.000</span>
 
                         </div>
 
@@ -532,20 +589,20 @@
 
                 </div>
 
-                <!-- Milo -->
+                <!-- Premium Matcha -->
 
                 <div class="col-lg-6">
 
                     <div class="menu-item">
 
-                        <img src="/src/assets/images/milo.png"
+                        <img src="/src/assets/images/premium-matcha.jpg"
                             class="menu-img">
 
                         <div class="flex-grow-1">
 
-                            <h5>Milo</h5>
+                            <h5>Premium Matcha</h5>
 
-                            <span>Rp10.000</span>
+                            <span>Rp13.000</span>
 
                         </div>
 
@@ -559,20 +616,24 @@
 
                 </div>
 
-                <!-- Es Lemon -->
+                <!-- Cokelat Original -->
 
                 <div class="col-lg-6">
 
                     <div class="menu-item">
 
-                        <img src="/src/assets/images/es-lemon.png"
+                        <img src="/src/assets/images/cokelat-original.jpeg"
                             class="menu-img">
 
                         <div class="flex-grow-1">
 
-                            <h5>Es Lemon</h5>
+                            <small class="menu-badge favorite">
+                            🤎 Favorite
+                            </small>
 
-                            <span>Rp8.000</span>
+                            <h5>Cokelat Original</h5>
+
+                            <span>Rp11.000</span>
 
                         </div>
 
@@ -585,7 +646,58 @@
                     </div>
 
                 </div>
-                
+                <!-- BaCot (Banana Cokelat) -->
+
+                <div class="col-lg-6">
+
+                    <div class="menu-item">
+
+                        <img src="/src/assets/images/banana-cokelat.jpg"
+                            class="menu-img">
+
+                        <div class="flex-grow-1">
+
+                            <h5>BaCot (Banana Cokelat)</h5>
+
+                            <span>Rp13.000</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+
+                            <i class="bi bi-cart3"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+                <!-- Oreo (BaCot) -->
+
+                <div class="col-lg-6">
+
+                    <div class="menu-item">
+
+                        <img src="/src/assets/images/banana-cokelat-oreo.jpg"
+                            class="menu-img">
+
+                        <div class="flex-grow-1">
+
+                            <h5>Oreo (BaCot)</h5>
+
+                            <span>Rp14.000</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+
+                            <i class="bi bi-cart3"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
             </div>
                 
         </div>
@@ -697,108 +809,21 @@
 
                                 <i class="bi bi-cup-hot-fill"></i>
 
-                                Pilih Menu
-
-                            </label>
-
-                            <select
-                                id="menuSelect"
-                                class="form-select">
-
-                                <optgroup label="Coffee">
-
-                                    <option value="kopi-jahe" data-price="8000">
-                                        Kopi Jahe
-                                    </option>
-
-                                    <option value="kopi-hitam" data-price="8000">
-                                        Kopi Hitam
-                                    </option>
-
-                                    <option value="kopi-susu" data-price="8000">
-                                        Kopi Susu
-                                    </option>
-
-                                    <option value="kopi-susu-gula-aren" data-price="10000">
-                                        Kopi Susu Gula Aren
-                                    </option>
-
-                                    <option value="kopi-susu-vanila" data-price="10000">
-                                        Kopi Susu Vanilla
-                                    </option>
-
-                                </optgroup>
-
-                                <optgroup label="Non Coffee">
-
-                                    <option value="es-coklat" data-price="10000">
-                                        Es Cokelat
-                                    </option>
-
-                                    <option value="taro-latte" data-price="10000">
-                                        Taro Latte
-                                    </option>
-
-                                    <option value="milo" data-price="10000">
-                                        Milo
-                                    </option>
-
-                                    <option value="es-lemon" data-price="8000">
-                                        Es Lemon
-                                    </option>
-
-                                    <option value="caramel-latte" data-price="10000">
-                                        Caramel Latte
-                                    </option>
-
-                                </optgroup>
-
-                            </select>
-
-                        </div>
-
-                        <!-- Jumlah -->
-
+                        <!-- SHOPPING CART -->
                         <div class="mb-4">
-
                             <label class="form-label">
-
-                                <i class="bi bi-bag-plus-fill"></i>
-
-                                Jumlah
-
+                                <i class="bi bi-cart3"></i>
+                                Keranjang Pesanan
                             </label>
 
-                            <div class="quantity-box">
-
-                                <button
-                                    type="button"
-                                    id="minusBtn"
-                                    class="btn btn-outline-secondary">
-
-                                    -
-
-                                </button>
-
-                                <input
-                                    type="number"
-                                    id="quantity"
-                                    value="1"
-                                    min="1"
-                                    readonly>
-
-                                <button
-                                    type="button"
-                                    id="plusBtn"
-                                    class="btn btn-outline-secondary">
-
-                                    +
-
-                                </button>
-
+                            <div id="cartItems">
+                                <div class="text-center text-muted py-3">
+                                    Belum ada menu dipilih.
+                                </div>
                             </div>
 
                         </div>
+
 
                         <!-- Lokasi -->
 
@@ -816,7 +841,7 @@
                                 type="text"
                                 id="location"
                                 class="form-control"
-                                placeholder="Contoh: TR-O 2A / Depan Lab PLC"
+                                placeholder="Contoh: di Ruang A302 / Lab Komputer"
                                 required>
 
                         </div>
@@ -912,38 +937,20 @@
 
                         <!-- Total -->
 
-                        <div class="total-box">
-
-                            <div>
-
-                                <small>
-
-                                    Total Pesanan
-
-                                </small>
-
-                                <h3 id="totalPrice">
-
-                                    Rp8.000
-
-                                </h3>
-
+                        <div class="total-box mt-3">
+                                <div>
+                                    <small>Total Pesanan</small>
+                                    <h3 id="totalPrice">Rp0</h3>
+                                </div>
                             </div>
-
-                        </div>
 
                         <!-- Tombol -->
 
                         <div class="text-center mt-4">
 
-                            <button
-                                type="submit"
-                                class="btn btn-coffee btn-lg px-5">
-
-                                <i class="bi bi-cart-check-fill"></i>
-
+                            <button type="submit" class="btn btn-order">
+                                <i class="bi bi-cart-plus"></i>
                                 Pesan Sekarang
-
                             </button>
 
                         </div>
@@ -971,7 +978,7 @@
 
             <div class="col-lg-6">
 
-                <img src="/src/assets/images/hero-coffee.jpg"
+                <img src="/src/assets/images/footer.jpeg"
                     class="img-fluid rounded-4 shadow-lg about-image"
                     alt="Coffee in Campus">
 
@@ -993,9 +1000,7 @@
 
                 <p>
 
-                    <strong>VOLT3RA COFFEE</strong> merupakan usaha minuman kopi
-                    yang dikembangkan oleh mahasiswa Politeknik Negeri Madura
-                    sebagai bagian dari program kewirausahaan kampus.
+                    <strong>VOLT3RA COFFEE</strong> merupakan usaha minuman kopi yang dirintis oleh mahasiswa Politeknik Negeri Madura melalui Program Pendanaan Internal Kewirausahaan yang diselenggarakan oleh UPA PKK Poltera.
                     Kami menghadirkan kopi berkualitas dengan harga yang
                     terjangkau bagi mahasiswa, dosen, dan seluruh civitas akademika.
 
@@ -1067,58 +1072,30 @@
 
         <div class="row gy-4">
             
-            <!-- Lokasi -->
-            <div class="col-lg-4">
-
-                <h5>Lokasi</h5>
-
-                <ul class="footer-links">
-
-                    <li>
-
-                        <i class="bi bi-geo-alt-fill"></i>
-
-                        Kantin Politeknik Negeri Madura
-
-                    </li>
-
-                </ul>
-
-            </div>
-
             <!-- Media Sosial -->
-            <div class="col-lg-4">
+            
+            <div class="social-links">
+                <a href="https://www.tiktok.com/@kedai_volt3racoffee?_r=1&_t=ZS-9BvFJPbdr4H"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <i class="bi bi-tiktok"></i>
+                    TikTok
+                </a>
 
-                <h5>Media Sosial</h5>
-
-                <ul class="footer-links">
-
-                    <li>
-
-                        <a href="#" target="_blank">
-
-                            <i class="bi bi-instagram"></i>
-
-                            Instagram
-
-                        </a>
-
-                    </li>
-
-                    <li>
-
-                        <a href="#" target="_blank">
-
-                            <i class="bi bi-whatsapp"></i>
-
-                            WhatsApp
-
-                        </a>
-
-                    </li>
-
-                </ul>
-
+                <a href="https://www.instagram.com/volt3racoffee_campus?gwpx=ZTh1NHhpbzlmd21r"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <i class="bi bi-instagram"></i>
+                    Instagram
+                </a>
+                <a href="https://maps.app.goo.gl/tL81m8V8vSVa6PY47"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Politeknik Negeri Madura
+                    <i class="bi bi-box-arrow-up-right"></i>
+                </a>
             </div>
 
             <!-- Order -->
@@ -1134,7 +1111,7 @@
 
                 </p>
 
-                <a href="#"
+                <a href="#order"
                     class="btn btn-warning fw-semibold">
 
                     Pesan Sekarang
