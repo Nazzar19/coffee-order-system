@@ -1480,3 +1480,53 @@ textarea.form-control{
 .social-links i {
     margin-right: 5px;
 }
+/* FIX HOVER ANIMATION COFFEE & NON-COFFEE */
+
+.favorite-menu .menu-item {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease !important;
+    will-change: transform;
+}
+
+.favorite-menu .menu-item:hover,
+.favorite-menu .menu-item[data-aos="fade-up"]:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.16) !important;
+    z-index: 5;
+}
+
+/* Touchscreen */
+@media (hover: none) {
+    .favorite-menu .menu-item:hover {
+        transform: none !important;
+    }
+}
+
+/* SAMAKAN UKURAN KARTU MENU COFFEE */
+.favorite-menu .menu-item {
+    min-height: 113px !important;
+    height: 113px !important;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+/* Area informasi menu */
+.favorite-menu .menu-item > div,
+.favorite-menu .menu-item .menu-info {
+    min-width: 0;
+}
+
+/* Badge tidak menambah tinggi kartu */
+.favorite-menu .menu-item .badge {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+/* Tampilan HP */
+@media (max-width: 576px) {
+    .favorite-menu .menu-item {
+        min-height: 100px !important;
+        height: 100px !important;
+    }
+}
